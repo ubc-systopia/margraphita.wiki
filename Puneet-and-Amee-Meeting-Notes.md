@@ -13,7 +13,7 @@
 
 ### Assignments:
 1. Review together on call (branch noattr)
-2. **(PM):** edit the top level cmake file to make sure wt does not get made everytime. **<- update: done. I check for the wt binary in the wiredtiger top level directory. **
+2. **(PM):** edit the top level cmake file to make sure wt does not get made everytime. __<- update: done. I check for the wt binary in the wiredtiger top level directory.__
 
 ### Questions:
 1. Why the concatenated index in edge table. Currently we have 3 indexes (src_nodeid, dst_nodeid, edge_src_dst), why edge_src_dst

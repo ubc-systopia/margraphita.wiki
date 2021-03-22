@@ -13,5 +13,5 @@ Task List:
 
 Assignments:
 Review together on call (branch noattr)
-
+(PM): edit the cmake file to make sure wt does not get made everytime
 Name of functions/file reviewed:

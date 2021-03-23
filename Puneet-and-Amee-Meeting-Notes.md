@@ -24,7 +24,7 @@ Name of functions/file reviewed: common.h node, edge struct
 
 ## March 23, 2021
 ### Task List:
-1. get_out_degree : (i) Change projection from nodeid_src_dst to src, (ii) Change Line 1020 to fetch srcid (remove dst_id) (iii) Change the logic
+1. get_out_degree : (i) Change projection from nodeid_src_dst to src, (ii) Change Line 1020 to fetch srcid (remove dst_id) (iii) Change the logic remove current if condition + while loop with a single while loop. In if statement we aren't checking src_id == node_id and that is a bug, needs to be fixed.
 2. get_out_edges : (i) Change projection from nodeid_src_dst to nodeid_src, (ii) Get list vector : Same code as get_out_degree but add node_id in projection and check for cursor.src== node_id (iii) Decided that it returns only the vector of edge_ids.
 
 ### Assignments:

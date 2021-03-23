@@ -1,4 +1,4 @@
-# This is a journal of meeting notes (Edited by Puneet and Amee):
+# Code Walk-through Meeting notes (Edited by Puneet and Amee):
 
 ## Template: 
 - Date 

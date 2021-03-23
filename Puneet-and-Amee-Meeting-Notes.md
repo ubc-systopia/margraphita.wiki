@@ -1,4 +1,4 @@
-# This is a bullet journal of meeting notes (Edited by Punnet and Amee):
+# This is a journal of meeting notes (Edited by Punnet and Amee):
 
 ## Template: 
 - Date 
@@ -10,6 +10,7 @@
 ### Task List:
 1. Review Graph Structure for Std Graph in branch noattr
 2. Review functions related to Insert Node in Graph in branch noattr
+3. Resolve make errors on mac
 
 ### Assignments:
 1. Review together on call (branch noattr)

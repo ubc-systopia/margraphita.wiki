@@ -21,3 +21,16 @@
 2. Current implementation of get_out_edges scans using edge_src_dst replace it with search for src_nodeid for out-degree and dst_nodeid for in-degree function. 
 
 Name of functions/file reviewed: common.h node, edge struct
+
+## March 23, 2021
+### Task List:
+1. get_out_degree : (i) Change projection from nodeid_src_dst to src, (ii) Change Line 1020 to fetch srcid (remove dst_id) (iii) Change the logic
+2. get_out_edges : (i) Change projection from nodeid_src_dst to nodeid_src, (ii) Get list vector : Same code as get_out_degree but add node_id in projection and check for cursor.src== node_id (iii) Decided that it returns only the vector of edge_ids.
+
+### Assignments:
+1. (APT) Send public key to Puneet
+2. (APT) Make code changes for Task#1 and Task#2 above
+
+### Questions:
+
+Name of functions/file reviewed: standard_graph.cpp : APT to make a note of the functions

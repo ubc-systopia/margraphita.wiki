@@ -1,4 +1,4 @@
-# This is a journal of meeting notes (Edited by Punnet and Amee):
+# This is a journal of meeting notes (Edited by Puneet and Amee):
 
 ## Template: 
 - Date 

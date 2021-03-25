@@ -6,6 +6,30 @@
 - Assignments
 - Learnings
 
+(APT): Amee
+(PM) : Puneet
+
+## March 24, 2021
+### Task List with Assignment:
+1. (APT) get_in_edges: Changes (i) remove the if from 1445, it's redundant (ii) Do all cursor operations in one go, open the cursor read the hit + populate the edge_id vector (iii) vector<edge> in_edges keep and update accordingly, the vector of int for index is not needed, extra computation + boundary bug.
+2. (APT) get_out_edges: same changes as #1
+3. (PM) Add index on edge_id in edge table, if not write optimized
+4. (PM) node_attr remove we do not have attr format now.. it is a bit string (Line 207)
+5. (PM) remove duplicate src_edge index on edge table
+6. (APT) run the test
+7. (PM) add_node: node_cursor is a global cursor why have it?
+8. add_edge: while insertion how to handle edges with no mention of edge_id ... we cannot use raw mode i.e. auto incr + 1 nor can we use max edge_id assigned so far +1… computation overhead
+9. (PM and APT) Read wiredTiger raw mode
+10. (APT) compressing : check the representation of attributes attr in edge stuct
+11. (PM) Line 1029 and Line 1040 in add_edge change to undirected that's a bug.
+
+### Achievements
+
+### Questions:
+Add edge without edge_id how to handle? Global node cursor? 
+
+Name of functions/file reviewed: standard_graph.cpp: APT to make a note of the functions
+
 ## March 23, 2021
 ### Task List:
 1. get_out_degree : (i) Change projection from nodeid_src_dst to src, (ii) Change Line 1020 to fetch srcid (remove dst_id) (iii) Change the logic remove current if condition + while loop with a single while loop. In if statement we aren't checking src_id == node_id and that is a bug, needs to be fixed.
